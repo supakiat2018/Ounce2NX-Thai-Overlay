@@ -6,6 +6,14 @@ Tesla / Ultrahand Overlay สำหรับ **Nintendo Switch (Atmosphère)** �
 
 ---
 
+## ภาพตัวอย่าง (Screenshot)
+
+<p align="center">
+  <img src="images/overlay-preview.jpg" alt="Ounce2NX Thai Overlay Screenshot" width="75%" />
+</p>
+
+---
+
 ## คุณสมบัติหลัก (Features)
 - **Auto Thai on Open (ค่าเริ่มต้น = `ON`):** แค่ลง `.ovl` แล้วเปิด Overlay ขึ้นมา 1 ครั้ง ระบบจะสแกน `sdmc:/switch/ounce2nx/games/*/game.ini` และเติม `language = th` ให้ทุกเกมที่ยังไม่ได้ตั้งค่าโดยอัตโนมัติ
 - **สลับทีละเกม (`Thai (th)` ↔ `Default`):** เลือกเปิดหรือปิดภาษาไทยเฉพาะเกมได้ทันที พร้อมบันทึกเกมที่ผู้ใช้สั่งปิดไว้ใน `sdmc:/config/Ounce2NX-Thai/config.ini` เพื่อไม่ให้ Auto-Apply เขียนทับคืน
