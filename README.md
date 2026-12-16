@@ -46,9 +46,6 @@
 
 ---
 
-## หลักการทำงาน (How It Works)
-เกม Switch 2 ที่รองรับเมนู `Thai/English` จะเรียก API `nn::oe::GetDesiredLanguage()` เพื่อรับรหัสภาษา 2 ตัวอักษร `"th"` จากระบบ แต่ Switch 1 ไม่มีตัวเลือก `Thai/English` ใน System Settings  
-ตัวห่อ **Ounce2NX** รองรับคีย์ `language = th` ใน `game.ini` เพื่อดักและส่งค่า `"th"` ให้ตัวเกมแทนค่าจากเครื่อง Switch 1 ทำให้ตัวเกมโหลดฟอนต์และไฟล์ภาษาไทยทางการได้โดยอัตโนมัติ
 
 ---
 
