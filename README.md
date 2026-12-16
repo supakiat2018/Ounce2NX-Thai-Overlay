@@ -1,11 +1,5 @@
 # Ounce2NX Thai Overlay (`Ounce2NX-Thai.ovl`)
 
-Tesla / Ultrahand Overlay สำหรับ **Nintendo Switch (Atmosphère)** ใช้เปิด-ปิดภาษาไทยทางการ (`language = th`) ให้เกม Nintendo Switch 2 ที่รันผ่าน **Ounce2NX** บน Switch 1 ได้ทุกเกมจากหน้าเครื่อง โดยไม่ต้องมานั่งแก้ไขไฟล์ `game.ini` ทีละเกมบนคอมพิวเตอร์
-
-> **English Summary:** A Tesla / Ultrahand Overlay for Nintendo Switch (Atmosphère) that automatically manages `language = th` in `sdmc:/switch/ounce2nx/games/*/game.ini` so Switch 2 titles running via **Ounce2NX** launch in official Thai on Switch 1 (which does not natively expose the Switch 2 `Thai/English` system language menu).
-
----
-
 ## ภาพตัวอย่าง (Screenshot)
 
 <p align="center">
