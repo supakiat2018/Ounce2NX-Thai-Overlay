@@ -1,0 +1,10 @@
+build/
+bak*/
+output/
+*.elf
+*.nacp
+*.map
+*.ovl
+*.nro
+*.zip
+tests/*.exe
